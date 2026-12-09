@@ -21,8 +21,8 @@ To write a program to predict the profit of a city using the linear regression m
 ```
 /*
 Program to implement the linear regression using gradient descent.
-Developed by: Akshaya S
-RegisterNumber: 212224060015
+Developed by: Robinson.R
+RegisterNumber: 212224060218 
 */
 import numpy as np
 import pandas as pd
